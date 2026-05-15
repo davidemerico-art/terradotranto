@@ -6,7 +6,7 @@ export default function TerraDOtrantoPage() {
     <main className="mx-auto max-w-5xl px-4 py-10">
       <article className="rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-700">
         <h1 className="text-4xl font-extrabold text-brand-dark dark:text-slate-100">
-          Terra d&apos;Otranto: storia, mito e stemma
+          Terra d&apos;Otranto: Storia, mito e stemma
         </h1>
 
         <div className="mt-6 flex items-center gap-6 rounded-xl bg-slate-50 p-5 dark:bg-slate-800">
